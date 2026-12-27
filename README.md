@@ -17,6 +17,11 @@ OpenTelemetry signal correlation engine for distributed tracing analysis and roo
 | Tests / テスト | Not yet | 未実装 |
 | Docs / ドキュメント | Planned | 企画中 |
 
+## Analysis / 分析
+
+- [Analysis](docs/analysis.md) (Japanese): guidelines for changes, assessment, and improvements / 改修の指針・観点別の評価・改善点
+- [Metrics](docs/metrics.csv): weekly commits, pull requests, and issues / 週ごとのコミット・PR・Issue など
+
 ## Tech Stack / 技術スタック
 
 - **Language / 言語:** Go
